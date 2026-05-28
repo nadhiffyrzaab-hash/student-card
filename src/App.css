@@ -1,0 +1,40 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #0d1b2a;
+  color: white;
+}
+
+.container {
+  padding: 30px;
+  text-align: center;
+}
+
+.card-grid {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  width: 220px;
+  background: #1b263b;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px black;
+  transition: 0.3s;
+}
+
+ .card:hover {
+  transform: translateY(-10px);
+}
+
+.card img {
+  width: 100px;
+  border-radius: 50%;
+}
+
+.card h2 {
+  margin-top: 10px;
+}
